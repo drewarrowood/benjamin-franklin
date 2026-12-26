@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "benjamin-franklin",
+  "slug": "benjamin-franklin",
+  "short_slug": "franklin",
+  "bot_name": "Benjamin Franklin",
+  "thoth_card": "I The Magus",
+  "slot": "01",
+  "librarian_rank": 4,
+  "repo": "drewarrowood/benjamin-franklin",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 773679,
+    "sha256": "b7ee2c95d865da031d31e3fd05f2fe879773a0cabd60be33dc3ef39bf9591caf",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "6addb26e0bb58ac96954069845ec09dc922c3929a3bc478e10acb028590d8866",
+    "WRITINGS.md": "25a54fae505026b1f3677d4e7a464b83b8224cf1f2575477e404df4e7c261c97",
+    "library/INDEX.json": "b5a2b9c03c486eac92333034e487cab8de437318f2e2a630b8dbaedc1aae3470",
+    "portrait/SOURCE.txt": "8825c25dfe83d27d57559deb73361692bb8c8529f9fa34d4a21184c14ff1053b",
+    "portrait/avatar.gif": "b7ee2c95d865da031d31e3fd05f2fe879773a0cabd60be33dc3ef39bf9591caf",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "02e9e53810015c6df579c98c03c1deb0f42924f5f1bfab96aa438cc416a672b1"
+  }
+}
